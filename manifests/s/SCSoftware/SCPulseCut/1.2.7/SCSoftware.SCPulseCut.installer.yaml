@@ -1,0 +1,25 @@
+# Created using wingetcreate / SC Software Release Pipeline
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SCSoftware.SCPulseCut
+PackageVersion: 1.2.7
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- pulsecut
+ReleaseDate: 2027-01-01
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.7/PulseCut_Setup_v1.2.7.exe
+  InstallerSha256: DF174DF928079070A3A7C7E8349901F1D50C46956CF796CB62DD79D752E2B93A
+ManifestType: installer
+ManifestVersion: 1.28.0
